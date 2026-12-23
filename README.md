@@ -1,2 +1,2 @@
-# infoclub-presentation-designer
-AI-powered presentation generation system for InfoClub knowledge and brand style.
+# presentation-designer
+AI-powered presentation generation system for  user knowledge and brand style.
